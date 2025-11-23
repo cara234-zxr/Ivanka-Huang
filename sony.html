@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ivanka Huang | Sony</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* 这里是专门针对Sony页面的微调，不影响其他页面 */
+        
+        /* 电脑端强制变成2列布局 */
+        @media (min-width: 769px) {
+            .sony-gallery-grid {
+                display: grid;
+                /* 强制两列，每列等宽 */
+                grid-template-columns: 1fr 1fr; 
+                gap: 30px;
+                /* 限制一下最大宽度，防止2张图并排时显得过于巨大，保持精致感 */
+                max-width: 900px; 
+                margin: 0 auto 3rem auto;
+            }
+        }
+
+        /* 手机端保持单列，和全局CSS一致 */
+        @media (max-width: 768px) {
+            .sony-gallery-grid {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 20px;
+                margin-bottom: 2rem;
+            }
+            .sony-gallery-grid img {
+                width: 100%;
+                height: auto;
+            }
+        }
+
+        /* 图片通用效果 */
+        .sony-gallery-grid img {
+            width: 100%;
+            height: auto;
+            display: block;
+            filter: grayscale(10%);
+            transition: transform 0.4s ease;
+        }
+        
+        .sony-gallery-grid img:hover {
+            transform: scale(1.02);
+            filter: grayscale(0%);
+            box-shadow: 0 10px 25px rgba(106, 27, 154, 0.15);
+        }
+
+        /* 底部文字样式调整 */
+        .bottom-text {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 2rem auto; /* 底部留点白 */
+            color: #666;
+            font-weight: 300;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="brand"><h1>IVANKA HUANG</h1></div>
+        <div class="contact-info">
+            <a href="mailto:Ivanka_huang0305@outlook.com">Ivanka_huang0305@outlook.com</a>
+            <div class="location">SHANGHAI / MELBOURNE</div>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Profile</a></li>
+            <li><a href="film.html">Film</a></li>
+            <li><a href="drone.html">Drone</a></li>
+            <li><a href="sony.html" class="active">Sony</a></li>
+            <li><a href="hasselblad.html">Hasselblad</a></li>
+            <li><a href="leica.html">Leica</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2 class="page-title">Digital Precision</h2>
+        
+        <!-- 第一段文字：在图片上方 -->
+        <div class="cat-desc" style="margin-bottom: 3rem;">
+            <p>
+                The city never sleeps, and it moves faster than the eye can register. My digital workflow is built for speed and adaptability. The sensor becomes an extension of my nervous system, reacting instantly to the shifting lights and fleeting moments of the metropolis.
+            </p>
+        </div>
+
+        <!-- 图片区域：2x2 排列 -->
+        <div class="sony-gallery-grid">
+            <img src="images/18.jpg" alt="Sony Digital 1">
+            <img src="images/19.jpg" alt="Sony Digital 2">
+            <img src="images/20.jpg" alt="Sony Digital 3">
+            <img src="images/21.jpg" alt="Sony Digital 4">
+        </div>
+
+        <!-- 第二段文字：在图片下方 -->
+        <div class="bottom-text">
+            <p>
+                Whether it is the low-light neon reflections in a rainy Shanghai alleyway or the harsh, high-contrast shadows of a Melbourne noon, the digital medium allows for a clinical precision. It is about capturing the "now" with absolute clarity, freezing the rapid pulse of modern life into a static frame.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

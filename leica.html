@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ivanka Huang | Leica</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* --- 莱卡页面专用样式 --- */
+        
+        /* 布局容器 */
+        .leica-wrapper {
+            display: flex;
+            align-items: center; /* 垂直居中 */
+            justify-content: center;
+            gap: 50px; /* 图片和文字之间的间距 */
+            margin-bottom: 4rem;
+        }
+
+        /* 左侧图片区域 */
+        .leica-img-box {
+            flex: 1; /* 占比 */
+            max-width: 450px; /* 限制最大宽度，让图片变小一点 */
+            width: 100%;
+        }
+
+        .leica-img-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+            box-shadow: 10px 10px 30px rgba(0,0,0,0.05); /* 加一点淡淡的阴影显立体 */
+            transition: transform 0.3s;
+        }
+        
+        .leica-img-box img:hover {
+            transform: scale(1.02);
+        }
+
+        /* 右侧文字区域 */
+        .leica-text-box {
+            flex: 1.2; /* 文字区域稍微宽一点 */
+            text-align: left; /* 电脑上左对齐，阅读更舒服 */
+            color: #555;
+            font-weight: 300;
+        }
+
+        /* 底部新增的联系方式区域 */
+        .contact-action {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #f0f0f0; /* 加一条细顶线 */
+        }
+
+        .contact-action p {
+            font-family: 'Cinzel', serif;
+            font-size: 1.1rem;
+            color: var(--text-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-link {
+            font-family: 'Lato', sans-serif;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            font-weight: bold;
+            border-bottom: 2px solid transparent;
+        }
+
+        .contact-link:hover {
+            border-bottom: 2px solid var(--secondary-color);
+        }
+
+        /* --- 手机端适配 --- */
+        @media (max-width: 768px) {
+            .leica-wrapper {
+                flex-direction: column; /* 手机上变成竖排 */
+                gap: 30px;
+            }
+            .leica-img-box {
+                max-width: 100%; /* 手机上图片宽度占满 */
+            }
+            .leica-text-box {
+                text-align: center; /* 手机上文字居中 */
+                padding: 0 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="brand"><h1>IVANKA HUANG</h1></div>
+        <div class="contact-info">
+            <a href="mailto:Ivanka_huang0305@outlook.com">Ivanka_huang0305@outlook.com</a>
+            <div class="location">SHANGHAI / MELBOURNE</div>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Profile</a></li>
+            <li><a href="film.html">Film</a></li>
+            <li><a href="drone.html">Drone</a></li>
+            <li><a href="sony.html">Sony</a></li>
+            <li><a href="hasselblad.html">Hasselblad</a></li>
+            <li><a href="leica.html" class="active">Leica</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2 class="page-title">The Invisible Observer</h2>
+        
+        <!-- 左图右文布局 -->
+        <div class="leica-wrapper">
+            <!-- 左：图片 -->
+            <div class="leica-img-box">
+                <img src="images/25.jpg" alt="Leica Street Photography">
+            </div>
+
+            <!-- 右：文字 -->
+            <div class="leica-text-box">
+                <p style="margin-bottom: 1.5rem;">
+                    To see without being seen. To capture the human condition without disturbing it. The Leica is the tool of the invisible observer. The rangefinder mechanism allows me to see what is happening outside the frame before it enters, enabling the capture of the "decisive moment."
+                </p>
+                <p>
+                    Street photography is an exercise in intuition. It is about finding the extraordinary in the mundane, the subtle connections between strangers, and the quiet poetry of daily life. With this camera, I am merely a mirror reflecting the unscripted reality of the street.
+                </p>
+            </div>
+        </div>
+
+        <!-- 底部联系方式 -->
+        <div class="contact-action">
+            <p>CONTACT ME</p>
+            <a href="mailto:Ivanka_huang0305@outlook.com" class="contact-link">Ivanka_huang0305@outlook.com</a>
+        </div>
+    </div>
+</body>
+</html>
